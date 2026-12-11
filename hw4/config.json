@@ -1,0 +1,9 @@
+{
+  "horizon": 14,
+  "contexts": [14, 28, 42, 56],
+  "hidden_size": 24,
+  "epochs": 5,
+  "batch_size": 512,
+  "learning_rate": 0.003,
+  "seed": 7
+}
